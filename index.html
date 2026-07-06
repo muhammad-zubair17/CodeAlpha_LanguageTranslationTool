@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Language Translation Tool</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>🌐 Language Translator</h1>
+      <p>Translate text between 20+ languages instantly</p>
+    </header>
+
+    <section class="controls">
+      <div class="select-group">
+        <label for="source-lang">From</label>
+        <select id="source-lang"></select>
+      </div>
+
+      <button id="swap-btn" class="icon-btn" title="Swap languages" aria-label="Swap languages">⇄</button>
+
+      <div class="select-group">
+        <label for="target-lang">To</label>
+        <select id="target-lang"></select>
+      </div>
+    </section>
+
+    <section class="panels">
+      <div class="panel">
+        <textarea id="source-text" placeholder="Enter text to translate..." maxlength="500"></textarea>
+        <div class="panel-footer">
+          <span id="char-count">0 / 500</span>
+          <div class="panel-actions">
+            <button id="speak-source" class="icon-btn" title="Listen to source text" aria-label="Listen to source text">🔊</button>
+            <button id="clear-btn" class="icon-btn" title="Clear text" aria-label="Clear text">🗑️</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div id="translated-text" class="output" aria-live="polite">
+          <span class="placeholder">Translation will appear here...</span>
+        </div>
+        <div class="panel-footer">
+          <span id="status"></span>
+          <div class="panel-actions">
+            <button id="speak-target" class="icon-btn" title="Listen to translation" aria-label="Listen to translation">🔊</button>
+            <button id="copy-btn" class="icon-btn" title="Copy translation" aria-label="Copy translation">📋</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <button id="translate-btn" class="translate-btn">Translate</button>
+
+    <footer class="app-footer">
+      <p>CodeAlpha Internship — Task: Language Translation Tool</p>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
